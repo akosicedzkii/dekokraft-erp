@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env
+.env*.local
+data/
+uploads/
+*.db
+*.db-wal
+*.db-shm
+*.sql
+tsconfig.tsbuildinfo
+.DS_Store
+npm-debug.log*
